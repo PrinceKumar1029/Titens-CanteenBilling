@@ -22,8 +22,8 @@ Manual paper billing in a college canteen is slow during breaks and prone to cal
 
 | Member & Assigned Function | Student Name | SAP ID |
 | :--- | :--- | :--- |
-| **Member 1** — `showMenu()`,`generateBill()`  | `Prince Kumar` | `590040122` |
-| **Member 2** — `takeOrder()` | `Member 2 Name` | `590042797` |
+| **Member 1** — `showMenu()`,`takeOrder()`  | `Prince Kumar` | `590040122` |
+| **Member 2** — `generateBill()` | `Member 2 Ritesh Gupta` | `590042797` |
 
 ---
 
