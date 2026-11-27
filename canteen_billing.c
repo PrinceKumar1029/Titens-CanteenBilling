@@ -23,7 +23,7 @@ int main() {
         {3, "Cold Coffee", 45.0, 0},
         {4, "Veg Sandwich", 50.0, 0},
         {5, "Masala Dosa", 60.0, 0},
-        {6, "Egg Roll", 80.0, 0}
+        {6, "Panner Roll", 80.0, 0}
     };
     int choice, i, empty;
     float cartTotal;
