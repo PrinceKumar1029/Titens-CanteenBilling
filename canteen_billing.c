@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-// Structure to store each canteen menu item
+// Structure to store each canteen menu item "Used ai to write this part"
 struct Item {
     int id;
     char name[30];
